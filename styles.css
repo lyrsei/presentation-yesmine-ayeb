@@ -1,0 +1,105 @@
+/* css styles */
+:root {
+  --r-background-color: #fcfffa;
+  --r-main-color: #828282;
+  --r-heading-color: #87a07b;
+  --r-link-color: #9999cc;
+  --r-muted-color: #a0a0a0;
+  --r-link-color: #9999cc;
+  --r-link-color-hover: #b3b3dd;
+  --r-selection-background-color: #9999cc;
+  --r-selection-color: #fcfffa;
+}
+
+/* =================================
+   OPENING TITLE SLIDE
+================================= */
+
+.reveal .slides section.title-slide {
+  text-align: center;
+}
+
+/* Interview context */
+.reveal .slides section.title-slide h2 {
+  font-size: 0.72em !important;
+  font-weight: 600 !important;
+  color: #828282;
+  line-height: 1.3;
+  text-transform: none;
+  margin-bottom: 2.8em !important;
+}
+
+/* Name + presentation title */
+.title-slide .main-title {
+  max-width: 90%;
+  margin: 0 auto 1.8em;
+  font-size: 1.5em;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Presenter name */
+.title-slide .presenter {
+  display: block;
+  font-size: inherit;
+  font-weight: inherit;
+  color: #828282;
+  margin-bottom: 0.15em;
+}
+
+/* Presentation title */
+.title-slide .talk-title {
+  display: block;
+  font-size: inherit;
+  font-weight: inherit;
+  color: #87a07b;
+}
+
+/* Research group and institution */
+.title-slide .affiliation {
+  font-size: 0.7em;
+  font-weight: 400;
+  color: #828282;
+  line-height: 1.6;
+}
+
+/* Date */
+.title-slide .date {
+  font-size: 0.65em;
+  color: #a0a0a0;
+  margin-top: 1em;
+}
+
+/* Menu toggle icon */
+.reveal .slide-menu-button,
+.reveal .slide-menu-button i,
+.reveal .slide-menu-button svg {
+  color: #9999cc !important;
+}
+
+.reveal .slide-menu-button:hover,
+.reveal .slide-menu-button:focus-visible {
+  color: #b3b3dd !important;
+}
+
+/* Currently selected menu item */
+.slide-menu-wrapper .active-menu-panel li.selected {
+  background-color: rgba(153, 153, 204, 0.22) !important;
+  color: #fcfffa !important;
+}
+
+/* Active slide indicator */
+.slide-menu-wrapper .active-menu-panel li.active {
+  color: #9999cc !important;
+}
+
+/* Customize Quarto slide menu hamburger icon */
+.reveal .slide-menu-button .fa-bars::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%239999cc' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z'/%3E%3C/svg%3E") !important;
+}
+
+.aj3-slide-image {
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
